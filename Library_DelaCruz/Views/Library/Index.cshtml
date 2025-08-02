@@ -1,0 +1,29 @@
+﻿@model IEnumerable<Library_DelaCruz.Models.Book>
+
+@{
+    ViewData["Title"] = "Library";
+}
+
+<h1>Library</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Book Title</th>
+            <th>Author</th>
+            <th>Genre</th>
+            <th>Is Available</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.Author.Name</td>
+                <td>@book.Genre</td>
+                <td>@book.IsAvailable</td>
+            </tr>
+        }
+    </tbody>
+</table>
